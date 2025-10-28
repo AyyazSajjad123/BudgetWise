@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "empty-state-transactions",
+      "description": "Empty state for transactions list",
+      "imageUrl": "https://images.unsplash.com/photo-1759779460124-616b38d4e314?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpbGx1c3RyYXRpb24lMjBkb2N1bWVudHxlbnwwfHx8fDE3NjE1NjYyMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "illustration document"
+    },
+    {
+      "id": "empty-state-budgets",
+      "description": "Empty state for budgets list",
+      "imageUrl": "https://images.unsplash.com/photo-1662144374178-753a74fa28fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbGx1c3RyYXRpb24lMjBwaWdneS1iYW5rfGVufDB8fHx8MTc2MTYyODk1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "illustration piggy-bank"
+    },
+    {
+      "id": "empty-state-accounts",
+      "description": "Empty state for accounts list",
+      "imageUrl": "https://images.unsplash.com/photo-1609636850937-0939e94eee78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbGx1c3RyYXRpb24lMjB3YWxsZXR8ZW58MHx8fHwxNzYxNjI4OTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "illustration wallet"
+    }
+  ]
 }
